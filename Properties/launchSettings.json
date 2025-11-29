@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "SwitchMosaic_new (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "SwitchMosaic_new (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}
